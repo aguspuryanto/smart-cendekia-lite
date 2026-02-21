@@ -1,0 +1,7 @@
+{
+  "name": "Smart Cendekia",
+  "description": "Sistem Terintegrasi Ekosistem Lembaga Pendidikan: Yayasan, Manajemen Sekolah, Pesantren, Keuangan, LMS, dan Operasional.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
